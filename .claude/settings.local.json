@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --js --app --no-tailwind --no-eslint --no-src-dir --no-turbopack --use-npm --import-alias \"@/*\" --yes)"
+    ]
+  }
+}
