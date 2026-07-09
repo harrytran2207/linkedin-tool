@@ -191,7 +191,6 @@ export default function Home() {
   return (
     <div className="wrap">
       <header className="top">
-        <span className="tag">Katalon Marketing · internal</span>
         <h1>LinkedIn AI Visibility Scorer</h1>
         <p>
           Scores a post/article draft against a checklist built from LinkedIn Business&apos;s own guidance (June 2026),
